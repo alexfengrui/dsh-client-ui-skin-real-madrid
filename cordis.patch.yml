@@ -1,0 +1,6 @@
+# Real Madrid skin bundle patch: register the client skin plugin row.
+# Install with: dsh plugin --profile web add <this-package-path>
+# Remove by uninstalling the package (the row goes away on next boot).
+- insert:
+    - id: ui-skin-real-madrid
+      name: 'dsh-client-ui-skin-real-madrid'
