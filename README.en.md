@@ -75,6 +75,10 @@ The plugin registers one web client module that injects multi-layer backgrounds 
 
 See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
+## Rights & Takedown Policy
+
+This is a **free, non-commercial** fan work. If you believe any content here (including the club crest or wordmarks) infringes your rights, contact **75410638@qq.com** immediately — verified infringements will be removed within **24 hours**.
+
 ## Compatibility
 
 - Developed and tested on DeepSeek Harness `0.1.1-rc.2` (macOS, web profile)

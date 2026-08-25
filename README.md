@@ -75,6 +75,10 @@ dsh plugin --profile web remove dsh-client-ui-skin-real-madrid
 
 详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
 
+## 权利与下架政策
+
+本项目为**免费、非商业用途**的球迷作品。如果您认为本项目中的任何内容（包括队徽、字标等）侵犯您的合法权益，请立即通过 **75410638@qq.com** 与我们联系；经核实后，我们将在 **24 小时内下架或移除**相关内容。
+
 ## 环境与兼容性
 
 - 在 DeepSeek Harness `0.1.1-rc.2`（macOS, web profile）开发并实测

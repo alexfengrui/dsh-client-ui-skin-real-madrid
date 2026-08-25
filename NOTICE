@@ -1,4 +1,25 @@
-Real Madrid C.F. club crest: trademark of Real Madrid C.F.,
-embedded for personal non-commercial fan use only (CC BY-NC-SA 4.0).
-Background photo: Unsplash (Unsplash License).
-DeepSeek Harness (c) DeepSeek — used under its own terms.
+NOTICE / 素材来源与权利台账
+
+1. Real Madrid C.F. club crest (lib/client.js, CREST data)
+   - Trademark of Real Madrid C.F.
+   - Embedded for personal non-commercial fan use only.
+   - NOT covered by the MIT license; see CC BY-NC-SA note in LICENSE.
+
+2. Background photos (embedded as data URIs in lib/client.js)
+   - Night stadium:  https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9
+   - Day stadium:    https://images.unsplash.com/photo-1522778119026-d647f0596c20
+   - Source platform: Unsplash (Unsplash License, free for commercial and
+     non-commercial use, no attribution required but attribution given)
+   - Downloaded: 2026-08-25
+   - Author attribution: available on the corresponding Unsplash photo pages
+     (photo page unreachable from this network at packaging time; source URLs
+     above are the canonical identifiers)
+
+3. "Real Madrid", the club crest, and related marks
+   - Trademarks of Real Madrid C.F. This is an unofficial fan work, not
+     affiliated with or endorsed by Real Madrid C.F.
+
+4. Takedown policy / 下架政策
+   - If any content infringes your rights, contact 75410638@qq.com.
+   - Verified infringements will be removed within 24 hours.
+   - 如有侵权请联系 75410638@qq.com，核实后 24 小时内下架。
