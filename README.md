@@ -42,7 +42,7 @@
 dsh plugin --profile web add https://github.com/alexfengrui/dsh-client-ui-skin-real-madrid
 ```
 
-然后重启 Harness：`launchctl kickstart -k gui/$UID/com.alexfeng.deepseek-harness`（或你的启动方式），刷新页面生效。
+将 `<your-org>` 替换为你的组织标识，运行 `launchctl kickstart -k "gui/$UID/com.<your-org>.deepseek-harness"`（或用自己的方式重启 Harness），然后刷新页面。
 
 ## 卸载
 
@@ -77,7 +77,7 @@ dsh plugin --profile web remove dsh-client-ui-skin-real-madrid
 
 ## 权利与下架政策
 
-本项目为**免费、非商业用途**的球迷作品。如果您认为本项目中的任何内容（包括队徽、字标等）侵犯您的合法权益，请立即通过 **75410638@qq.com** 与我们联系；经核实后，我们将在 **24 小时内下架或移除**相关内容。
+本项目为**免费、非商业用途**的球迷作品。如果您认为本项目中的任何内容（包括队徽、字标等）侵犯您的合法权益，请立即通过 GitHub Issues 与我们联系；经核实后，我们将在 **24 小时内下架或移除**相关内容。
 
 ## 环境与兼容性
 
