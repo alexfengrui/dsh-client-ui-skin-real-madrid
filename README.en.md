@@ -42,7 +42,7 @@ Follows the DeepSeek Harness appearance setting (Light / Dark / System) and swit
 dsh plugin --profile web add https://github.com/alexfengrui/dsh-client-ui-skin-real-madrid
 ```
 
-Then restart Harness (`launchctl kickstart -k gui/$UID/com.alexfeng.deepseek-harness` or your own launch method) and refresh the page.
+Replace `<your-org>` with your organization identifier and run `launchctl kickstart -k "gui/$UID/com.<your-org>.deepseek-harness"` or use your usual method to restart Harness. Then refresh the page.
 
 ## Uninstall
 
@@ -77,7 +77,7 @@ See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Rights & Takedown Policy
 
-This is a **free, non-commercial** fan work. If you believe any content here (including the club crest or wordmarks) infringes your rights, contact **75410638@qq.com** immediately — verified infringements will be removed within **24 hours**.
+This is a **free, non-commercial** fan work. If you believe any content here (including the club crest or wordmarks) infringes your rights, open a GitHub issue immediately — verified infringements will be removed within **24 hours**.
 
 ## Compatibility
 
